@@ -6,6 +6,7 @@ import GuideComparison from './pages/GuideComparison'
 import GuideIntegration from './pages/GuideIntegration'
 import GuideMultiClient from './pages/GuideMultiClient'
 import GuideGartnerMQ from './pages/GuideGartnerMQ'
+import GuideTesting from './pages/GuideTesting'
 import Consulting from './pages/Consulting'
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
           <Route path="/guides/wms-erp-integrations" element={<GuideIntegration />} />
           <Route path="/guides/multi-client-3pl-wms" element={<GuideMultiClient />} />
           <Route path="/guides/gartner-magic-quadrant-wms" element={<GuideGartnerMQ />} />
+          <Route path="/guides/wms-testing-before-go-live" element={<GuideTesting />} />
           <Route path="/consulting" element={<Consulting />} />
         </Route>
       </Routes>

@@ -42,6 +42,13 @@ export default function Guides() {
               it stops being useful for your specific decision.
             </p>
           </Link>
+          <Link to="/guides/wms-testing-before-go-live" className="guide-list-item">
+            <h3>Testing a WMS Before Go-Live: What UAT Usually Misses</h3>
+            <p>
+              Exception scenarios, production user roles, real labels and devices, peak-volume waves, cutover
+              rehearsals, and the regression set you&rsquo;ll need for every upgrade after.
+            </p>
+          </Link>
         </div>
       </div>
     </section>
